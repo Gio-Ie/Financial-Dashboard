@@ -1,6 +1,6 @@
 {
   "asOf": "24 Dec 2026",
-  "updatedAt": "10:04 25 Dec 2026 UTC",
+  "updatedAt": "11:02 28 Dec 2026 UTC",
   "sections": [
     {
       "label": "Equities",
@@ -28,22 +28,22 @@
         {
           "name": "STOXX 600",
           "unit": "EUR pts",
-          "close": "658.61",
-          "daily": "+0.23%",
-          "ytd": "+9.4%",
+          "close": "657.07",
+          "daily": "+1.00%",
+          "ytd": "+9.2%",
           "dSign": 1,
           "ySign": 1,
-          "asOf": "24 Dec 2026"
+          "asOf": "23 Dec 2026"
         },
         {
           "name": "Nikkei 225",
           "unit": "JPY pts",
-          "close": "60,615",
-          "daily": "+0.70%",
-          "ytd": "+16.9%",
-          "dSign": 1,
+          "close": "60,245",
+          "daily": "-0.61%",
+          "ytd": "+16.2%",
+          "dSign": -1,
           "ySign": 1,
-          "asOf": "24 Dec 2026"
+          "asOf": "25 Dec 2026"
         },
         {
           "name": "MSCI EM",
@@ -146,11 +146,11 @@
           "name": "ECB 10Y Yield",
           "unit": "Yield %",
           "isBond": true,
-          "close": "3.30%",
-          "daily": "+1.5 bps",
-          "ytd": "-20.5 bps",
-          "dSign": 1,
-          "ySign": -1
+          "close": "\u2014",
+          "daily": "\u2014",
+          "ytd": "\u2014",
+          "dSign": 0,
+          "ySign": 0
         }
       ]
     }
