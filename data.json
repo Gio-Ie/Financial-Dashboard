@@ -1,6 +1,6 @@
 {
-  "asOf": "30 Dec 2026",
-  "updatedAt": "10:27 31 Dec 2026 UTC",
+  "asOf": "31 Dec 2026",
+  "updatedAt": "10:50 01 Jan 2027 UTC",
   "sections": [
     {
       "label": "Equities",
@@ -8,32 +8,32 @@
         {
           "name": "S&P 500",
           "unit": "USD pts",
-          "close": "7,331.44",
-          "daily": "-0.84%",
-          "ytd": "+6.9%",
+          "close": "7,265.61",
+          "daily": "-0.90%",
+          "ytd": "+5.9%",
           "dSign": -1,
           "ySign": 1,
-          "asOf": "30 Dec 2026"
+          "asOf": "31 Dec 2026"
         },
         {
           "name": "Nasdaq",
           "unit": "USD pts",
-          "close": "24,730",
-          "daily": "-0.83%",
-          "ytd": "+6.4%",
+          "close": "24,493",
+          "daily": "-0.96%",
+          "ytd": "+5.4%",
           "dSign": -1,
           "ySign": 1,
-          "asOf": "30 Dec 2026"
+          "asOf": "31 Dec 2026"
         },
         {
           "name": "STOXX 600",
           "unit": "EUR pts",
-          "close": "663.04",
-          "daily": "+0.16%",
-          "ytd": "+10.2%",
-          "dSign": 1,
+          "close": "662.68",
+          "daily": "-0.05%",
+          "ytd": "+10.1%",
+          "dSign": -1,
           "ySign": 1,
-          "asOf": "30 Dec 2026"
+          "asOf": "31 Dec 2026"
         },
         {
           "name": "Nikkei 225",
@@ -48,12 +48,12 @@
         {
           "name": "MSCI EM",
           "unit": "USD pts",
-          "close": "56.37",
-          "daily": "-0.63%",
-          "ytd": "+2.2%",
-          "dSign": -1,
+          "close": "56.42",
+          "daily": "+0.09%",
+          "ytd": "+2.3%",
+          "dSign": 1,
           "ySign": 1,
-          "asOf": "30 Dec 2026"
+          "asOf": "31 Dec 2026"
         }
       ]
     },
@@ -63,22 +63,22 @@
         {
           "name": "Gold",
           "unit": "USD / oz",
-          "close": "3,533.60",
-          "daily": "-0.86%",
-          "ytd": "-18.4%",
-          "dSign": -1,
+          "close": "3,596.70",
+          "daily": "+1.79%",
+          "ytd": "-16.9%",
+          "dSign": 1,
           "ySign": -1,
-          "asOf": "30 Dec 2026"
+          "asOf": "31 Dec 2026"
         },
         {
           "name": "Crude Oil WTI",
           "unit": "USD / bbl",
-          "close": "76.36",
-          "daily": "-3.26%",
-          "ytd": "+33.2%",
-          "dSign": -1,
+          "close": "80.87",
+          "daily": "+5.91%",
+          "ytd": "+41.1%",
+          "dSign": 1,
           "ySign": 1,
-          "asOf": "30 Dec 2026"
+          "asOf": "31 Dec 2026"
         }
       ]
     },
@@ -88,9 +88,9 @@
         {
           "name": "EUR / USD",
           "unit": "Rate",
-          "close": "1.0597",
-          "daily": "-0.61%",
-          "ytd": "-9.6%",
+          "close": "1.0585",
+          "daily": "-0.11%",
+          "ytd": "-9.7%",
           "dSign": -1,
           "ySign": -1,
           "asOf": "ECB daily"
@@ -98,12 +98,12 @@
         {
           "name": "USD / JPY",
           "unit": "Rate",
-          "close": "162.7360",
-          "daily": "+0.09%",
-          "ytd": "+3.8%",
-          "dSign": 1,
+          "close": "162.4270",
+          "daily": "-0.19%",
+          "ytd": "+3.6%",
+          "dSign": -1,
           "ySign": 1,
-          "asOf": "30 Dec 2026"
+          "asOf": "31 Dec 2026"
         }
       ]
     },
@@ -114,23 +114,23 @@
           "name": "US Treasury 10Y",
           "unit": "Yield %",
           "isBond": true,
-          "close": "5.06%",
-          "daily": "-0.8 bps",
-          "ytd": "+86.6 bps",
-          "dSign": -1,
+          "close": "5.20%",
+          "daily": "+14.4 bps",
+          "ytd": "+101.0 bps",
+          "dSign": 1,
           "ySign": 1,
-          "asOf": "30 Dec 2026"
+          "asOf": "31 Dec 2026"
         },
         {
           "name": "US Treasury 1Y",
           "unit": "Yield %",
           "isBond": true,
-          "close": "4.30%",
-          "daily": "-2.2 bps",
-          "ytd": "-33.7 bps",
-          "dSign": -1,
+          "close": "4.31%",
+          "daily": "+0.4 bps",
+          "ytd": "-33.3 bps",
+          "dSign": 1,
           "ySign": -1,
-          "asOf": "30 Dec 2026"
+          "asOf": "31 Dec 2026"
         },
         {
           "name": "ECB 1Y Yield",
